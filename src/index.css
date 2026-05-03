@@ -1,0 +1,50 @@
+:root {
+  --mk-font: "DM Sans", "Inter", "Segoe UI", Arial, sans-serif;
+  --mk-bg: #f4f6f8;
+  --mk-surface: #ffffff;
+  --mk-text-primary: #1c252e;
+  --mk-text-secondary: #637381;
+  --mk-border: #e5e8eb;
+  --mk-primary: #2065d1;
+  --mk-primary-soft: #e9f0fb;
+  --mk-danger: #b71d18;
+  --mk-shadow-sm: 0 1px 2px 0 rgba(145, 158, 171, 0.16);
+  --mk-shadow-md: 0 8px 16px rgba(145, 158, 171, 0.16);
+  --mk-radius: 12px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  font-family: var(--mk-font);
+  background: var(--mk-bg);
+  color: var(--mk-text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: var(--mk-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
